@@ -1,0 +1,5 @@
+{
+    "watch": ["*.js", "Config/*.js", "Controllers/*.js", "Models/*.js", "Routes/*.js"],
+    "ignore": ["node_modules/*", "logs/*"],
+    "delay": "1000"
+}

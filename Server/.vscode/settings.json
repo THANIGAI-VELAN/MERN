@@ -1,0 +1,13 @@
+// {
+//   // Use a normal vertical caret
+//   "editor.cursorStyle": "line",
+//   "editor.cursorBlinking": "blink",
+
+//   // If you use the Vim extension, keep a line cursor for all modes
+//   "vim.cursorStylePerMode": {
+//     "normal": "line",
+//     "visual": "line",
+//     "insert": "line",
+//     "replace": "line"
+//   }
+// }
